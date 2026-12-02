@@ -40,14 +40,14 @@ export default function Home() {
       <section className="py-20 px-6 bg-white">
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
           <div className="relative h-80 md:h-96 rounded-xl overflow-hidden">
-            <Image src="/heroconstruccion.jpeg" alt="Construimos sueños" fill className="object-cover" />
+            <Image src="/proyecto1.png" alt="Construimos sueños" fill className="object-cover" />
           </div>
           <div>
-            <h2 className="text-4xl font-bold mb-4 text-slate-900">Construimos sueños</h2>
+            <h2 className="text-4xl font-bold mb-4 text-slate-900">Ingeniería que respalda cada decisión</h2>
             <p className="text-lg text-gray-600">
-              Cada proyecto es una historia que ayudamos a construir, desde los planos hasta
-              la última puerta. En HabiTec convertimos tu idea en una realidad sólida,
-              con profesionalismo y atención al detalle.
+              Ofrecemos servicios de arquitectura, ingeniería civil, avalúos y construcción,
+              combinando experiencia profesional y conocimiento del sector para
+              atender las necesidades de cada proyecto.
             </p>
           </div>
         </div>
@@ -199,8 +199,9 @@ export default function Home() {
       <div className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition">
         <div className="relative h-64">
           <Image
-            src="/proyecto1.png"
+            src="/fachada-posterior.png"
             alt="Casa Moderna - Diseño Arquitectónico"
+            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
             fill
             className="object-cover"
           />

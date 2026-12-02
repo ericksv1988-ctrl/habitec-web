@@ -123,7 +123,8 @@ export default function ArquitecturaIngenieriaConstructoraCotoBrusPage() {
             <p className="mt-6 max-w-3xl text-lg leading-8 text-gray-300">
               Diseño arquitectónico, ingeniería civil, construcción y gestión
               de permisos para proyectos en San Vito, Coto Brus y diferentes
-              comunidades de la Zona Sur de Costa Rica.
+              comunidades de la Zona Sur de Costa Rica, tales como Corredores,
+              Golfito, Parrita, Puerto Jimenez y Palmar Norte.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4">
